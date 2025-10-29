@@ -1,0 +1,22 @@
+# Tabela de Temperaturas Semanais - Santa Luz (PI)
+
+# Lista de dicionários com os dados da semana
+temperaturas = [
+    {"Dia": "Segunda-feira", "Mínima (°C)": 23, "Máxima (°C)": 36, "Condição": "Ensolarado"},
+    {"Dia": "Terça-feira", "Mínima (°C)": 22, "Máxima (°C)": 35, "Condição": "Parcialmente nublado"},
+    {"Dia": "Quarta-feira", "Mínima (°C)": 24, "Máxima (°C)": 37, "Condição": "Ensolarado"},
+    {"Dia": "Quinta-feira", "Mínima (°C)": 23, "Máxima (°C)": 34, "Condição": "Chuvas isoladas"},
+    {"Dia": "Sexta-feira", "Mínima (°C)": 22, "Máxima (°C)": 33, "Condição": "Nublado"},
+    {"Dia": "Sábado", "Mínima (°C)": 23, "Máxima (°C)": 35, "Condição": "Ensolarado"},
+    {"Dia": "Domingo", "Mínima (°C)": 24, "Máxima (°C)": 36, "Condição": "Parcialmente nublado"},
+]
+
+# Exibe a tabela formatada
+print("=" * 60)
+print(f"{'Dia':<15} {'Mínima (°C)':<15} {'Máxima (°C)':<15} {'Condição':<20}")
+print("=" * 60)
+
+for t in temperaturas:
+    print(f"{t['Dia']:<15} {t['Mínima (°C)']:<15} {t['Máxima (°C)']:<15} {t['Condição']:<20}")
+
+print("=" * 60)
